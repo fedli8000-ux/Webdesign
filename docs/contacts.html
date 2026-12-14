@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Смачний обід</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><h1>Смачний обід</h1><nav><a href="index.html">Головна</a><a href="recipe.html">Рецепт</a><a href="about.html">Автор</a><a href="contacts.html" class="active" aria-current="page">Контакти</a></nav></header>
+<main>
+<h2>Зворотний зв’язок</h2><form onsubmit="event.preventDefault();document.getElementById('status').textContent='Дані перевірено локально.';this.reset()"><label>Ім’я <input required name="name"></label><label>Email <input required type="email" name="email"></label><label>Повідомлення <textarea required name="message"></textarea></label><button>Надіслати</button></form><p id="status" role="status"></p>
+</main>
+<footer>Смачний обід</footer>
+</body>
+</html>
